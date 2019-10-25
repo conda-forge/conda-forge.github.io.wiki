@@ -1,0 +1,15 @@
+- Activation recipes
+  - GCC - https://github.com/conda-forge/ctng-compiler-activation-feedstock
+  - Clang, OSX - https://github.com/conda-forge/clang-compiler-activation-feedstock
+  - gfortran, OSX - https://github.com/conda-forge/gfortran_osx-64-feedstock
+
+- Implementation packages
+  - GCC - https://github.com/conda-forge/ctng-compilers-feedstock
+  - gfortran, OSX - https://github.com/conda-forge/gfortran_impl_osx-64-feedstock
+  - clang
+      - https://github.com/conda-forge/llvmdev-feedstock
+      - https://github.com/conda-forge/libcxx-feedstock
+      - https://github.com/conda-forge/clangdev-feedstock
+      - https://github.com/conda-forge/openmp-feedstock
+      - https://github.com/conda-forge/tapi-feedstock
+      - OSX - https://github.com/conda-forge/cctools-and-ld64-feedstock
